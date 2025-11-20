@@ -1,0 +1,72 @@
+body{
+    background-image: url(./background.jpg);
+    background-size: cover;
+}
+
+.heading
+{
+    text-align: center;
+    color:white;
+}
+.container
+{
+    display: flex;
+    justify-content: space-around;
+    color:white;
+}
+.user
+{
+    border: 2px solid none;
+  width: 293px;
+  border-radius: 10px;
+}
+button
+{
+    padding:5px 15px 5px 15px;
+    font-weight: bold;
+    background-color: palevioletred;
+    border-radius: 10px;
+    cursor: pointer;
+}
+#btn1:hover
+{
+   background-color: rgb(104, 95, 95);
+   color: white; 
+}
+#btn2:hover
+{
+   background-color:cornflowerblue;
+   color: white; 
+}
+#btn3:hover
+{
+   background-color:burlywood;
+   color: white; 
+}
+#btn4:hover
+{
+   background-color:#ebb1b1;
+   color: white; 
+}
+#btn5:hover
+{
+   background-color:rgb(190, 37, 114);
+   color: white; 
+}
+#btn6:hover
+{
+   background-color:rgb(196, 232, 161);
+   color: white; 
+}
+#status
+{
+    color:burlywood;
+}
+#status2
+{
+    color:rgb(196, 232, 161);
+}
+#status3
+{
+    color:darkkhaki;
+}
